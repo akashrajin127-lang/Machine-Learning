@@ -70,6 +70,11 @@ Output:
 
 5. Open `Untitled.ipynb` and run all cells.
 
+
+   Output:
+   <img width="572" height="454" alt="image" src="https://github.com/user-attachments/assets/759a50de-5e64-4096-99bc-8d7f5895beea" />
+
+
 ## Project Objective
 The main objective is to understand how machine learning can be used to predict sales based on business data.
 
