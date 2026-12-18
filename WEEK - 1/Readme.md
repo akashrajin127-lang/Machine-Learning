@@ -78,6 +78,14 @@ pip install pandas matplotlib scikit-learn
 3. Open `SimpleLinearRegression.ipynb` in Jupyter Notebook or Google Colab.
 
 4. Run all cells sequentially.
+Output:
+
+
+
+<img width="820" height="561" alt="image" src="https://github.com/user-attachments/assets/f60a1abf-89d3-4171-9485-57481c5eac52" />
+
+
+
 
 ## 9. Conclusion
 
